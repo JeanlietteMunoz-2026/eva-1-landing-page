@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clases Particulares</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav class="site-nav">
+            <div class="logo">Clases Particulares</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#horario">Horario</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="hero" id="inicio">
+            <h1>Clases Particulares</h1>
+            <p>Si te cuesta alguna materia, contactme.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="productos" id="productos">
+            <h2>Productos destacados</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Matematica desde cero</h3>
+                    <img src="asset\img\matematicas desde cero.webp" alt="Matematica desde cero">
+                    <p>Orientada para alumnos de enseñanza media.</p>
+                </article>
+                <article class="card">
+                    <h3>Quimica</h3>
+                    <img src="asset\img\quimica.jpg" alt="Quimica">
+                    <p>Explicaciones claras y ejercicios prácticos.</p>
+                </article>
+                <article class="card">
+                    <h3>Física</h3>
+                    <img src="asset\img\física.jpg" alt="Física">
+                    <p>Explicaciones claras y ejercicios prácticos.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="horario" id="horario">
+            <h2>Horario de atención</h2>
+            <p>Lunes a viernes: 7:00 - 20:00</p>
+            <p>Sábado: 8:00 - 18:00</p>
+            <p>Domingo: 9:00 - 16:00</p>
+            <p>Horario especiales para personas con necesidades especiales</p>
+        </section>
+
+        <section class="contacto" id="contacto">
+            <h2>Formulario de contacto</h2>
+            <form action="#" method="post">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Conéctate con nosotros</p>
+        <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">WhatsApp</a>
+        </div>
+        <p>© 2026 Clases Particulares. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
