@@ -1,69 +1,118 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clases Particulares</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <nav class="site-nav">
-            <div class="logo">Clases Particulares</div>
-            <ul class="nav-links">
+        <nav class="site-nav" aria-label="Navegación principal">
+            <a class="brand" href="#inicio">
+                <img src="asset/img/logo-clases-.jpg" alt="Logotipo Clases Particulares" class="logo-img">
+                <span>Clases Particulares</span>
+            </a>
+            <ul class="nav-links" id="nav-list">
                 <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#productos">Productos</a></li>
-                <li><a href="#horario">Horario</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#acerca">Acerca</a></li>
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
         </nav>
+
         <div class="hero" id="inicio">
-            <h1>Clases Particulares</h1>
-            <p>Si te cuesta alguna materia, contactme.</p>
+            <p class="eyebrow">Tu apoyo escolar confiable</p>
+            <h1>Clases particulares para mejorar tus resultados</h1>
+            <p>Clases personalizadas en matemática, química y física pensadas para alumnos de escuela y secundaria.</p>
+            <a class="cta-btn" href="#contacto">Solicita una clase</a>
         </div>
     </header>
 
     <main>
-        <section class="productos" id="productos">
-            <h2>Productos destacados</h2>
+        <section id="servicios">
+            <h2>Servicios disponibles</h2>
+            <p>Clases individuales, asesorías por videollamada y talleres de refuerzo con material didáctico.</p>
             <div class="cards">
                 <article class="card">
-                    <h3>Matematica desde cero</h3>
-                    <img src="asset\img\matematicas desde cero.webp" alt="Matematica desde cero">
-                    <p>Orientada para alumnos de enseñanza media.</p>
+                    <figure>
+                        <img src="asset/img/matematicas desde cero.webp" alt="Clases de matemática" loading="lazy">
+                        <figcaption>Matemática para todos los niveles</figcaption>
+                    </figure>
+                    <h3>Matemática</h3>
+                    <p>Preparación para exámenes, tareas y comprensión de conceptos básicos.</p>
                 </article>
                 <article class="card">
-                    <h3>Quimica</h3>
-                    <img src="asset\img\quimica.jpg" alt="Quimica">
-                    <p>Explicaciones claras y ejercicios prácticos.</p>
+                    <figure>
+                        <img src="asset/img/quimica.jpg" alt="Clases de química" loading="lazy">
+                        <figcaption>Química con explicación paso a paso</figcaption>
+                    </figure>
+                    <h3>Química</h3>
+                    <p>Clases teóricas y prácticas para estudiantes de secundaria y nivel inicial.</p>
                 </article>
                 <article class="card">
+                    <figure>
+                        <img src="asset/img/fisica.jpg" alt="Clases de física" loading="lazy">
+                        <figcaption>Física clara y divertida</figcaption>
+                    </figure>
                     <h3>Física</h3>
-                    <img src="asset\img\física.jpg" alt="Física">
-                    <p>Explicaciones claras y ejercicios prácticos.</p>
+                    <p>Refuerzo en mecánica, electricidad y problemas típicos de examen.</p>
                 </article>
             </div>
         </section>
 
-        <section class="horario" id="horario">
-            <h2>Horario de atención</h2>
-            <p>Lunes a viernes: 7:00 - 20:00</p>
-            <p>Sábado: 8:00 - 18:00</p>
-            <p>Domingo: 9:00 - 16:00</p>
-            <p>Horario especiales para personas con necesidades especiales</p>
+        <section id="acerca">
+            <h2>Por qué elegirnos</h2>
+            <div class="about-grid">
+                <article>
+                    <h3>Atención personalizada</h3>
+                    <p>Una clase diseñada para tu ritmo, con ejemplos claros y tareas adaptadas.</p>
+                </article>
+                <article>
+                    <h3>Material de calidad</h3>
+                    <p>Guías, hojas de ejercicios y resúmenes para practicar antes de las evaluaciones.</p>
+                </article>
+                <aside class="highlight">
+                    <h3>Todo lo que necesitas saber</h3>
+                    <p>Horarios flexibles, clases online o presenciales, y una experiencia pensada para tu éxito académico.</p>
+                </aside>
+            </div>
         </section>
 
-        <section class="contacto" id="contacto">
-            <h2>Formulario de contacto</h2>
+        <section id="horario">
+            <h2>Horario de atención</h2>
+            <div class="horario-grid">
+                <div>
+                    <h3>Lunes a viernes</h3>
+                    <p>7:00 - 20:00</p>
+                </div>
+                <div>
+                    <h3>Sábado</h3>
+                    <p>8:00 - 18:00</p>
+                </div>
+                <div>
+                    <h3>Domingo</h3>
+                    <p>9:00 - 16:00</p>
+                </div>
+            </div>
+            <p class="horario-note">También ofrecemos atención especial para estudiantes con necesidades educativas.</p>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Escribe tus datos y te responderemos a la brevedad para organizar tu primera clase.</p>
             <form action="#" method="post">
-                <label for="nombre">Nombre</label>
+                <label for="nombre">Nombre completo</label>
                 <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
 
                 <label for="correo">Correo electrónico</label>
                 <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
 
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="(+569) 1234-5678">
+
                 <label for="mensaje">Mensaje</label>
-                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="¿Qué materia te interesa?" required></textarea>
 
                 <button type="submit">Enviar mensaje</button>
             </form>
@@ -71,7 +120,7 @@
     </main>
 
     <footer>
-        <p>Conéctate con nosotros</p>
+        <p>Conéctate con nosotros y reserva tu clase</p>
         <div class="social-links">
             <a href="#">Facebook</a>
             <a href="#">Instagram</a>
